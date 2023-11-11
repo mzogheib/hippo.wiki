@@ -7,6 +7,7 @@
 ## API - Node.js
 - Set the `accessToken` expiry under _Applications > APIs > Name of API_
 - When client side apps (below) request access to this API (by logging in with a specified `audience`) their `accessToken`s will expire by this time
+- In order for client side apps to use a `refreshToken` for this API enable "Allow Offline Access" under _Applications > APIs > Name of API_
 ## Regular web app - Next.js
 - `@auth0/nextjs-auth0`
 - Need to refresh the token manually
