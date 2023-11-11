@@ -4,3 +4,9 @@
   * https://github.com/mzogheib/hippo/pull/1
 
 # Session & token expiry
+## RWA
+- `@auth0/nextjs-auth0`
+- Need to refresh the token manually
+## SPA
+- `@auth0/auth0-react`
+- `getAccessTokenSilently()` will fetch a new token itself 
