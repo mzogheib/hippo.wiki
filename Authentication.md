@@ -9,4 +9,4 @@
 - Need to refresh the token manually
 ## SPA
 - `@auth0/auth0-react`
-- `getAccessTokenSilently()` will fetch a new token itself 
+- `getAccessTokenSilently()` will fetch a new token itself if the current `accessToken` will expire within 60 seconds
