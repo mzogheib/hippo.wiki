@@ -13,7 +13,7 @@
 ## Regular web app - Next.js
 - `@auth0/nextjs-auth0`
 - Ensure `offline_access` is added to `scope`
-- `getAccessToken` will use the `refreshToken` to get a new `accessToken` if the current one has expired
+- `getAccessToken()` will use the `refreshToken` to get a new `accessToken` if the current one has expired
   - https://github.com/auth0/nextjs-auth0/blob/main/src/session/get-access-token.ts#L295
 
 ## Single page app - React
