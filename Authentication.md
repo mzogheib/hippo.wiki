@@ -13,4 +13,4 @@
 ## Single page app - React
 - `@auth0/auth0-react`
 - `getAccessTokenSilently()` will fetch a new token itself if the current `accessToken` will expire within 60 seconds
-  - https://github.com/auth0/auth0-spa-js/blob/main/src/Auth0Client.ts#L1165
+  - https://github.com/auth0/auth0-spa-js/blob/main/src/Auth0Client.ts#L639
