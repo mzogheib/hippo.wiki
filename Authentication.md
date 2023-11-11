@@ -14,5 +14,5 @@
 - `@auth0/auth0-react`
 - `getAccessTokenSilently()` will fetch a new token itself if the current `accessToken` will expire within 60 seconds
   - https://github.com/auth0/auth0-spa-js/blob/main/src/Auth0Client.ts#L639
-  - If `useRefreshToken` is set on `Auth0Provider` then a `refreshToken` will be used to get the new `accessToken`. The expiry times for the `refreshToken` can be configured in the application settings.
+  - If `useRefreshTokens` is set on `Auth0Provider` then a `refreshToken` will be used to get the new `accessToken`. The expiry times for the `refreshToken` can be configured in the application settings.
   - Otherwise, a hidden iframe would be used. So long as the user is logged in a new token will be retrieved.
